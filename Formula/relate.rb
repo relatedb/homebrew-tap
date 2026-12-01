@@ -5,23 +5,23 @@ class Relate < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/relatedb/relate/releases/download/v1.4.0/relate-darwin-arm64"
-      sha256 "21b53ec8b11691f6465c0c12b79801585191b52f599bba888e933134b2af5e8a"
+      url "https://github.com/relatedb/relate/releases/download/v1.5.0/relate-darwin-arm64"
+      sha256 "1f005bd8d1b7167446d6c95e4269905a331fa16197df86cb1476344fa1f03e5b"
     end
     on_intel do
-      url "https://github.com/relatedb/relate/releases/download/v1.4.0/relate-darwin-amd64"
-      sha256 "113f61a90ff16d46798de4bd86d07de05c71d24c41a391da8f3677627a14b5eb"
+      url "https://github.com/relatedb/relate/releases/download/v1.5.0/relate-darwin-amd64"
+      sha256 "eb2df5b75b48c0983ac075242bdfa94f986bea63a621bf4ee9b24c65fc18e855"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/relatedb/relate/releases/download/v1.4.0/relate-linux-arm64"
-      sha256 "34c88985c3214e9dfb2ed3fdafb6da5b82f9d352c84ae154ffaf37d332aa6a81"
+      url "https://github.com/relatedb/relate/releases/download/v1.5.0/relate-linux-arm64"
+      sha256 "37a104fa1a8e0b2fe5cb92c6e9e3a44631c44afe2edf94f1765888d53493e9d9"
     end
     on_intel do
-      url "https://github.com/relatedb/relate/releases/download/v1.4.0/relate-linux-amd64"
-      sha256 "7f39bb3a11fe68955ec5ec7ea7783bb2429e8b48dfa0bd55afbf2aefa6ba74ad"
+      url "https://github.com/relatedb/relate/releases/download/v1.5.0/relate-linux-amd64"
+      sha256 "fc4eec69a6bd1d6ece7a08fb058171d932aeee0ab4c53b6b8be194263a59dd1c"
     end
   end
 
